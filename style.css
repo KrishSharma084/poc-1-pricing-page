@@ -30,6 +30,11 @@ body {
   border-radius: 0.6rem;
   position: relative;
 }
+h3 {
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-weight: 900;
+}
 .popular {
   border: 2px solid var(--primary-color);
 }
@@ -37,6 +42,7 @@ body {
 /* Card Heading */
 .pricing-card ul {
   color: var(--muted-color);
+  list-style-type: none;
 }
 
 /* Popular badge */
@@ -51,13 +57,51 @@ body {
   font-size: 0.9rem;
   font-weight: bold;
 }
-
+.price {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0.75rem 0;
+}
+.per-month {
+  font-size: 1.4rem;
+}
 /* buttons */
 .select-plan-btn {
   background-color: var(--primary-color);
   color: var(--card-bg);
+  width: 100%;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+.select-plan-btn:hover {
+  filter: brightness(0.9);
 }
 #closeModalBtn {
   background-color: var(--primary-color);
   color: var(--card-bg);
+  width: 100%;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+#closeModalBtn:hover {
+  filter: brightness(0.9);
+}
+
+/* Modal Card */
+.modal-card {
+  width: 100%;
+  max-width: 400px;
+  background-color: var(--card-bg);
+  padding: 2rem;
+  border-radius: 0.75rem;
 }
