@@ -1,0 +1,52 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+:root {
+  font-size: 16px;
+  --primary-color: #2563eb;
+  --bg-color: #f4f6fb;
+  --card-bg: #ffffff;
+  --text-color: #1a1a2e;
+  --muted-color: #6b7280;
+  --border-color: #e5e7eb;
+}
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+.pricing-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+/* Plan cards */
+.pricing-card {
+  padding: 24px;
+  background-color: var(--card-bg);
+  border: 2px solid var(--border-color);
+  border-radius: 0.6rem;
+}
+
+/* Card Heading */
+.pricing-card ul {
+  color: var(--muted-color);
+}
+
+/* Popular badge */
+.badge {
+  background-color: var(--primary-color);
+  color: var(--card-bg);
+}
+
+/* buttons */
+.select-plan-btn {
+  background-color: var(--primary-color);
+  color: var(--card-bg);
+}
+#closeModalBtn {
+  background-color: var(--primary-color);
+  color: var(--card-bg);
+}

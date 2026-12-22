@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Pricing Plans</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="pricing-container">
+      <h1>Our Pricing Plans</h1>
+      <article class="pricing-card">
+        <h3>Basic</h3>
+        <p class="price">$10 /mo</p>
+        <ul>
+          <li>5 Members</li>
+        </ul>
+        <button type="button" class="select-plan-btn">Select Plan</button>
+      </article>
+      <article class="pricing-card popular">
+        <span class="badge">Most Popular</span>
+        <h3>Pro</h3>
+        <p class="price">$29 /mo</p>
+        <ul>
+          <li>25 Members</li>
+        </ul>
+        <button type="button" class="select-plan-btn">Select Plan</button>
+      </article>
+      <article class="pricing-card">
+        <h3>Enterprise</h3>
+        <p class="price">$99 /mo</p>
+        <ul>
+          <li>Unlimited</li>
+        </ul>
+        <button type="button" class="select-plan-btn">Select Plan</button>
+      </article>
+    </main>
+    <div class="modal-backdrop" id="modalBackdrop">
+      <div
+        class="modal-card"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modalTitle"
+      >
+        <h2 id="modalTitle">Confirm Your Plan</h2>
+        <p id="modalMessage">You selected a plan.</p>
+        <button type="button" id="closeModalBtn">Close</button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
