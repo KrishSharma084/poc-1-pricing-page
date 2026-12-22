@@ -24,10 +24,14 @@ body {
 
 /* Plan cards */
 .pricing-card {
-  padding: 24px;
+  padding: 1.5rem;
   background-color: var(--card-bg);
   border: 2px solid var(--border-color);
   border-radius: 0.6rem;
+  position: relative;
+}
+.popular {
+  border: 2px solid var(--primary-color);
 }
 
 /* Card Heading */
@@ -39,6 +43,13 @@ body {
 .badge {
   background-color: var(--primary-color);
   color: var(--card-bg);
+  position: absolute;
+  top: -14px;
+  right: 30px;
+  padding: 0.3rem 0.75rem;
+  border-radius: 1rem;
+  font-size: 0.9rem;
+  font-weight: bold;
 }
 
 /* buttons */
