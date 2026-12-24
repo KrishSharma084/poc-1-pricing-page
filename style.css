@@ -30,6 +30,9 @@ body {
   border-radius: 0.6rem;
   position: relative;
 }
+.pricing-card:hover {
+  box-shadow: 5px 8px 3px gray;
+}
 h3 {
   text-transform: uppercase;
   letter-spacing: 0.04em;
@@ -95,6 +98,22 @@ h3 {
 }
 #closeModalBtn:hover {
   filter: brightness(0.9);
+}
+
+/* Backdrop Modal */
+
+.modal-backdrop {
+  background-color: rgba(0, 0, 0, 0.5);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  padding: 1rem;
+}
+.modal-backdrop.open {
+  display: flex;
 }
 
 /* Modal Card */
